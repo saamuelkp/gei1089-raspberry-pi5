@@ -1,0 +1,2 @@
+# Compilation de gyro.c pour ARM64 (statique)
+aarch64-linux-gnu-gcc -static -o gyro gyro.c
